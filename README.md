@@ -5,20 +5,9 @@
 - SENSOR FUSION / IMU+GPS (Tightly-Coupled)
 
 ## <div align=left>:heavy_plus_sign:REPO CONFIG</div>  
-#### PHAROS/MSG  
-* ROS based VEHICLE COM MSG   
-#### SENSOR IMU  
-* ebimu driver      : EB-IMU V5 9-DoF Low-Cost IMU SENSOR  
-* xsense ros driver : XSENSE MTI-30 9-DOF AHRS IMU SENSOR  
-#### SENSOR LiDAR  
-* MATLAB : MATLAB SUB SCRIPT
-* RGB LiDAR : FUSING LiDAR + RGB VISION  
-* VELODYNE LiDAR : Velodyne VLP 16 Package with 3 LiDAR  
-#### SENSOR TF  
-* ROS TF : Transformation between Sensors  
-#### SENSOR VISION
-* blckfly S FLIR : FLIR BlackFly S USB STEREO VISION  
-* Camera_umd     : UVC CAMERA for Logitech BRIO 4K 
+#### GPS-IMU
+* Main GPS-IMU Package for Sensor Fusion
+
 
 
 ## <div align=left>:heavy_plus_sign:REPO USE</div> 
