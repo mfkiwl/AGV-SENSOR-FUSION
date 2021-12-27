@@ -8,7 +8,9 @@
 #### GPS-IMU
 * Main GPS-IMU Package for Sensor Fusion
 
-
+## <div align=left>:heavy_plus_sign:REQUIREMENT</div>  
+### GTSAM  
+Georgia-Tech Smoothing and Mapping 
 
 ## <div align=left>:heavy_plus_sign:REPO USE</div> 
 <pre>cd catkin_ws/  
