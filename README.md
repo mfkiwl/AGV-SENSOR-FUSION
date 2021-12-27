@@ -1,8 +1,8 @@
-![header](https://capsule-render.vercel.app/api?type=rect&color=timeGradient&text=AGV%20SENSOR%20PACKAGE&fontSize=20)
+![header](https://capsule-render.vercel.app/api?type=rect&color=timeGradient&text=AGV%20SENSOR%20FUSION&fontSize=20)
 
 ## <div align=left>:heavy_plus_sign:REPO INFO</div>  
 - KAIST IRiS Lab. Autonomous Vehicle "PHAROS" 
-- SENSOR FUSION / IMU+GPS
+- SENSOR FUSION / IMU+GPS (Tightly-Coupled)
 
 ## <div align=left>:heavy_plus_sign:REPO CONFIG</div>  
 #### PHAROS/MSG  
