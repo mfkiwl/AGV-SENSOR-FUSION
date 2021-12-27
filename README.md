@@ -23,16 +23,10 @@
 
 ## <div align=left>:heavy_plus_sign:REPO USE</div> 
 <pre>cd catkin_ws/  
-git clone https://github.com/iismn/AGV-SENSOR-PACK  
+git clone https://github.com/iismn/AGV-SENSOR-FUSION
 cd .. && catkin_make</pre>
 
 ## <div align=left>:heavy_plus_sign:ADD INFO</div>
-#### VEHICLE CONSIST SENSOR 
-- Velodyne VLP-16 Hi-Res LiDAR x3  
-- Xsense MTI-30 AHRS IMU x1  
-- EB-IMU V5 AHRS IMU x1  
-- FLIR BlackFly S USB VISION x2  
-- Logitech BRIO 4K USB VISION x1  
-- Ublox M8P RTK-GPS x1
-- <del>Novatel RTK GPS+INS x1</del>
-- <del>Velodyne HDL-32 Hi-Res LiDAR x1</del>
+#### TEST SENSOR 
+- Xsense MTI-30 AHRS IMU / 300Hz
+- Ublox M8P RTK-GPS / 10Hz
