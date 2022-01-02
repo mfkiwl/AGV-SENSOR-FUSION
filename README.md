@@ -15,13 +15,13 @@
 
 ## <div align=left>REQUIREMENT</div>  
 #### Ubuntu   
-Ubuntu 18.04 / 20.04
+- Ubuntu 18.04 / 20.04
 #### ROS - Robot-Operating-System  
-ROS Melodic *(with Bionic Beaver)*  
-ROS Noetic *(with Focal Fossa)*  
+- ROS Melodic *(with Bionic Beaver)*  
+- ROS Noetic *(with Focal Fossa)*  
 #### GTSAM  
-Georgia-Tech Smoothing and Mapping  
-https://github.com/borglab/gtsam  
+- Georgia-Tech Smoothing and Mapping  
+- Package Github : https://github.com/borglab/gtsam  
 
 
 ## <div align=left>REPO USE</div> 
