@@ -8,7 +8,17 @@
 #### GPS-IMU
 * Main GPS-IMU Package for Sensor Fusion
 
+#### GPS-IMU-ODOM  
+* Remained for Future Works  
+#### GPS-IMU-VISION  
+* Remained for Future Works  
+
 ## <div align=left>REQUIREMENT</div>  
+#### Ubuntu   
+Ubuntu 18.04 / 20.04
+#### ROS - Robot-Operating-System  
+ROS Melodic *(with Bionic Beaver)*  
+ROS Noetic *(with Focal Fossa)*  
 #### GTSAM  
 Georgia-Tech Smoothing and Mapping  
 https://github.com/borglab/gtsam  
