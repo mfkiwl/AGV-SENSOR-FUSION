@@ -1,8 +1,9 @@
 ![header](https://capsule-render.vercel.app/api?type=rect&color=timeGradient&text=AGV%20SENSOR%20FUSION&fontSize=20)
 
 ## <div align=left>:heavy_plus_sign:REPO INFO</div>  
-- KAIST IRiS Lab. Autonomous Vehicle "PHAROS" 
 - SENSOR FUSION / IMU+GPS (Tightly-Coupled)
+- Sensor Fusion with GPS, IMU with tightyly-coupled method. Algorithm is performed with GTSAM 4.x and IMU Pre-integration.  
+
 
 ## <div align=left>:heavy_plus_sign:REPO CONFIG</div>  
 #### GPS-IMU
