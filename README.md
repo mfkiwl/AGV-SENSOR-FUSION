@@ -32,3 +32,7 @@ cd .. && catkin_make</pre>
 #### TEST SENSOR 
 - Xsense MTI-30 AHRS IMU / 300Hz
 - Ublox M8P RTK-GPS / 10Hz
+
+
+## <div align=left>Reference</div>
+- IMU Preintegration on Manifold for Efficient Visual-Inertial Maximum-a-Posteriori Estimation, Christian Forster, Luca Carlone, Frank Dellaert, and Davide Scaramuzza, RSS11  
