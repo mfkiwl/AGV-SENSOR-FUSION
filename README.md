@@ -12,6 +12,7 @@
 ## <div align=left>:heavy_plus_sign:REQUIREMENT</div>  
 ### GTSAM  
 Georgia-Tech Smoothing and Mapping 
+https://github.com/borglab/gtsam
 
 ## <div align=left>:heavy_plus_sign:REPO USE</div> 
 <pre>cd catkin_ws/  
