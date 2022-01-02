@@ -35,4 +35,4 @@ cd .. && catkin_make</pre>
 
 
 ## <div align=left>Reference</div>
-- IMU Preintegration on Manifold for Efficient Visual-Inertial Maximum-a-Posteriori Estimation, Christian Forster, Luca Carlone, Frank Dellaert, and Davide Scaramuzza, RSS11 [Link](http://www.roboticsproceedings.org/rss11/p06.pdf)
+- IMU Preintegration on Manifold for Efficient Visual-Inertial Maximum-a-Posteriori Estimation, Christian Forster, Luca Carlone, Frank Dellaert, and Davide Scaramuzza, RSS11 [PDF](http://www.roboticsproceedings.org/rss11/p06.pdf)
