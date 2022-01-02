@@ -1,19 +1,18 @@
 ![header](https://capsule-render.vercel.app/api?type=rect&color=timeGradient&text=AGV%20SENSOR%20FUSION&fontSize=20)
 
-## <div align=left>REPO INFO</div>  
+## <div align=left>Repository Information</div>  
 - Sensor Fusion with GPS, IMU with tightly-coupled method. Algorithm is performed with GTSAM 4.x and IMU Pre-integration.  
 - Initial Release (v 1.0)
 
-## <div align=left>REPO CONFIG</div>  
+## <div align=left>Fusion Ability</div>  
 #### GPS-IMU
 * Main GPS-IMU Package for Sensor Fusion
-
 #### GPS-IMU-ODOM  
 * Remained for Future Works  
 #### GPS-IMU-VISION  
 * Remained for Future Works  
 
-## <div align=left>REQUIREMENT</div>  
+## <div align=left>Pre Requirements</div>  
 #### Ubuntu   
 - Ubuntu 18.04 / 20.04
 #### ROS - Robot-Operating-System  
@@ -24,12 +23,12 @@
 - Package Github : https://github.com/borglab/gtsam  
 
 
-## <div align=left>REPO USE</div> 
+## <div align=left>How to Use</div> 
 <pre>cd catkin_ws/  
 git clone https://github.com/iismn/AGV-SENSOR-FUSION
 cd .. && catkin_make</pre>
 
-## <div align=left>ADD INFO</div>
+## <div align=left>Test Environment</div>
 #### TEST SENSOR 
 - Xsense MTI-30 AHRS IMU / 300Hz
 - Ublox M8P RTK-GPS / 10Hz
